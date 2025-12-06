@@ -1,0 +1,19 @@
+ID,Payment Date,Payment ID,Order ID,Amount Due,Tips,Discount,Total Paid,Payment Type,Payment Status
+1,01 Oct 2025,100,10,9.25,0,0,9.25,Card,Completed
+2,01 Oct 2025,101,11,21.25,0,0,10,Cash,Completed
+3,01 Oct 2025,102,11,21.25,0,0,11.25,Card,Completed
+4,02 Oct 2025,103,12,17,3,4,16,Card,Completed
+5,03 Oct 2025,104,13,15.5,0,2,13.5,Card,Completed
+6,01 Oct 2025,105,14,42.8193,0,0,20,Cash,Completed
+7,01 Oct 2025,106,14,42.8193,0,0,22.82,Card,Completed
+8,02 Oct 2025,107,15,5.136,0,0,5.14,Card,Refunded
+9,03 Oct 2025,108,16,19.758,0,0,10,Cash,Completed
+10,03 Oct 2025,109,16,19.758,0,0,9.76,Card,Completed
+11,01 Oct 2025,110,17,10.8918,0,0,10.9,Card,Completed
+12,05 Oct 2025,111,18,26.33588,2,0,25,Cash,Completed
+13,05 Oct 2025,115,18,26.33588,0,0,3.34,Card,Completed
+14,01 Oct 2025,116,19,72.13188,0,0,50,Cash,Completed
+15,01 Oct 2025,119,19,72.13188,0,0,22.13,Card,Completed
+16,01 Oct 2025,120,20,52.2573,0,0,25,Cash,Completed
+17,01 Oct 2025,121,20,52.2573,0,0,27.28,Card,Completed
+
